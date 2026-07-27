@@ -1,7 +1,12 @@
-import type { NextConfig } from "next";
-
-const nextConfig: NextConfig = {
-  /* config options here */
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+  output: "export",
+  images: {
+    unoptimized: true,
+  },
+  // Для репозитория second_lend раскомментируй:
+  basePath: "/second_lend",
+  assetPrefix: "/second_lend/",
 };
 
-export default nextConfig;
+module.exports = nextConfig;
